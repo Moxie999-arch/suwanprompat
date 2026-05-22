@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>นโยบาย - SUWARNPROMPAT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1" style="background:var(--color-orange);"></div>
+        <div class="blob blob-2" style="background:var(--color-yellow);"></div>
+        <div class="blob blob-3" style="background:var(--color-light-orange);"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Suwarnprompat Logo" style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+                SUWARNPROMPAT
+            </a>
+            <a href="index.html" class="btn btn-glass" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">กลับหน้าหลัก</a>
+        </div>
+    </nav>
+
+    <!-- Policies Hero Section -->
+    <section class="policies-hero container fade-up" style="padding-top: 120px; text-align: center; margin-bottom: 4rem;">
+        <h1 style="margin-bottom: 1rem;">นโยบายของเรา</h1>
+        <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">เรามุ่งมั่นที่จะพัฒนาและสร้างสรรค์สิ่งใหม่ๆ เพื่อประโยชน์สูงสุดของนักเรียนทุกคน</p>
+    </section>
+
+    <!-- Policies Content -->
+    <section class="container" style="padding-bottom: 4rem;">
+        <!-- Category 1: Academic Policies -->
+        <div class="policy-category fade-up">
+            <div class="category-header">
+                <h2 style="color: var(--color-orange); margin-bottom: 0.5rem;">ด้านวิชาการ</h2>
+                <p style="color: var(--color-text-light);">3 นโยบายด้านการศึกษาและพัฒนาวิชาการ</p>
+            </div>
+            <div class="policies-grid">
+                <!-- Policy 1-1 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">1</div>
+                    <h3>นโยบายการสอบวัดคุณภาพ</h3>
+                    <p>เพื่อวัดผลการเรียนรู้ของนักเรียนอย่างต่อเนื่องและยุติธรรม มีการสอบวัดผลแบบหลากหลาย</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>รายละเอียดเพิ่มเติม: เราใช้วิธีการทดสอบที่หลากหลาย เช่น การสอบ แบบทดสอบ โครงงาน และการศึกษาอิสระ เพื่อให้ได้ผลการประเมินที่ครอบคลุมและยุติธรรม</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 1-2 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">2</div>
+                    <h3>นโยบายการพัฒนาหลักสูตร</h3>
+                    <p>การปรับปรุงหลักสูตรให้สอดคล้องกับความต้องการของสมาชิกและอุตสาหกรรม</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>เราประเมินและปรับปรุงหลักสูตรอย่างสม่ำเสมออย่างน้อยปีละครั้ง เพื่อให้มั่นใจว่าเนื้อหาสอดคล้องกับความต้องการของตลาดแรงงาน</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 1-3 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">3</div>
+                    <h3>นโยบายสนับสนุนการศึกษา</h3>
+                    <p>การให้บริการสนับสนุนการศึกษาต่อ ทุนการศึกษา และคำปรึกษาการศึกษา</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>นักเรียนสามารถขอรับคำปรึกษาด้านการศึกษาต่อ และสมัครทุนการศึกษาต่างๆ ผ่านสำนักงานสภานักเรียน</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category 2: Activity Policies -->
+        <div class="policy-category fade-up" style="margin-top: 4rem;">
+            <div class="category-header">
+                <h2 style="color: var(--color-light-orange); margin-bottom: 0.5rem;">ด้านกิจกรรม</h2>
+                <p style="color: var(--color-text-light);">4 นโยบายด้านการจัดกิจกรรมและพัฒนาบุคลิกภาพ</p>
+            </div>
+            <div class="policies-grid">
+                <!-- Policy 2-1 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">4</div>
+                    <h3>นโยบายการจัดกิจกรรมเสริม</h3>
+                    <p>จัดกิจกรรมหลากหลายเพื่อพัฒนาทักษะและประสบการณ์ของนักเรียน</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>กิจกรรมต่างๆ ได้แก่ กีฬา ศิลปะ ดนตรี ตัวแทนนักเรียน และกิจกรรมเพื่อสังคม เพื่อให้นักเรียนได้พัฒนาตนเองอย่างสมดุล</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 2-2 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">5</div>
+                    <h3>นโยบายการประกวดและรางวัล</h3>
+                    <p>สนับสนุนการประกวดและมอบรางวัลให้กับนักเรียนที่มีผลงานดีเด่น</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>เราส่งเสริมการประกวดต่างๆ ทั้งระดับโรงเรียน ระดับจังหวัด และระดับประเทศ เพื่อให้นักเรียนได้โอกาสแสดงความสามารถ</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 2-3 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">6</div>
+                    <h3>นโยบายอาคารและสถานที่</h3>
+                    <p>การควบคุมการใช้อาคารและสถานที่เพื่อสนับสนุนกิจกรรมต่างๆ</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>ห้องประชุม ห้องสมุด สนามกีฬา และสถานที่อื่นๆ สามารถจองใช้เพื่อจัดกิจกรรมตามขั้นตอนที่กำหนด</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 2-4 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">7</div>
+                    <h3>นโยบายการระดมทุนกิจกรรม</h3>
+                    <p>การวางแผนและบริหารงบประมาณสำหรับกิจกรรมต่างๆ</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>งบประมาณสำหรับกิจกรรมได้จากเงินสมาชิก การบริจาค และการระดมทุน โดยต้องมีความโปร่งใสและตรวจสอบได้</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Category 3: Social Policies -->
+        <div class="policy-category fade-up" style="margin-top: 4rem;">
+            <div class="category-header">
+                <h2 style="color: var(--color-yellow); margin-bottom: 0.5rem;">ด้านสังคม</h2>
+                <p style="color: var(--color-text-light);">นโยบายด้านสัมพันธ์และความเป็นน้ำหนึ่งใจเดียวกัน</p>
+            </div>
+            <div class="policies-grid">
+                <!-- Policy 3-1 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">8</div>
+                    <h3>นโยบายป้องกันการแยแส</h3>
+                    <p>ป้องกันและแก้ไขปัญหาการแยแส รังแกทางข่าวชาติศาสนา และวัฒนธรรม</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>เรากำหนดหลักเกณฑ์อย่างเคร่งครัดในการป้องกันการแยแส และมีช่องทางการรับเรื่องร้องเรียนที่ปลอดภัย</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 3-2 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">9</div>
+                    <h3>นโยบายการป้องกันความรุนแรง</h3>
+                    <p>สร้างสภาพแวดล้อมที่ปลอดภัยและปราศจากการใช้ความรุนแรง</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>เราเสริมสร้างวัฒนธรรมการแก้ไขปัญหาอย่างสันติและมีการฝึกอบรมเกี่ยวกับการจัดการความขัดแย้ง</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 3-3 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">10</div>
+                    <h3>นโยบายสุขภาพจิตใจ</h3>
+                    <p>การดูแลและสนับสนุนสุขภาพจิตใจของนักเรียน</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>มีการให้คำปรึกษากับนักเรียนที่มีปัญหาด้านจิตใจ และการฝึกอบรมเรื่องการจัดการความเครียด</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+
+                <!-- Policy 3-4 -->
+                <div class="policy-card" onclick="openPolicyDetail(event)">
+                    <div class="policy-number">11</div>
+                    <h3>นโยบายความเท่าเทียมและสิทธิ</h3>
+                    <p>ให้ความสำคัญกับสิทธิและสถานะเท่าเทียมของนักเรียนทุกคน</p>
+                    <div class="policy-content" style="display:none;">
+                        <p>ไม่มีการเลือกปฏิบติ ไม่ว่าเรื่องเพศ เชื้อชาติ ศาสนา หรือฐานะของผู้ปกครอง</p>
+                        <p><strong>ลิงค์:</strong> <a href="#" target="_blank">ดาวน์โหลดเอกสารนโยบาย </a></p>
+                    </div>
+                    <span class="view-more-link">ดูเพิ่มเติม </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Policy Books Section -->
+        <div style="margin-top: 6rem; padding: 3rem; background: linear-gradient(135deg, rgba(250,225,133,0.3), rgba(255,153,78,0.3)); border-radius: 30px;">
+            <h2 style="text-align: center; margin-bottom: 2rem;">เอกสารหนังสือนโยบายทั้งเล่ม</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+                <a href="#" onclick="openPolicyBook(event)" style="text-decoration: none;">
+                    <div class="glass-panel" style="padding: 2rem; text-align: center; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <h3 style="margin: 0 0 0.5rem 0;">เล่มที่ 1: นโยบายด้านวิชาการ</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">3 นโยบายที่เกี่ยวกับการศึกษา</p>
+                    </div>
+                </a>
+                <a href="#" onclick="openPolicyBook(event)" style="text-decoration: none;">
+                    <div class="glass-panel" style="padding: 2rem; text-align: center; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <h3 style="margin: 0 0 0.5rem 0;">เล่มที่ 2: นโยบายด้านกิจกรรม</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">4 นโยบายที่เกี่ยวกับกิจกรรมต่างๆ</p>
+                    </div>
+                </a>
+                <a href="#" onclick="openPolicyBook(event)" style="text-decoration: none;">
+                    <div class="glass-panel" style="padding: 2rem; text-align: center; cursor: pointer; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-5px)'" onmouseout="this.style.transform='translateY(0)'">
+                        <h3 style="margin: 0 0 0.5rem 0;">เล่มที่ 3: นโยบายด้านสังคม</h3>
+                        <p style="color: var(--color-text-light); margin: 0;">4 นโยบายที่เกี่ยวกับสัมพันธ์</p>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container" style="padding: 3rem 0; text-align: center; color: var(--color-text-light);">
+        &copy; 2026 SUWARNPROMPAT. All rights reserved.
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function openPolicyDetail(event) {
+            const card = event.currentTarget;
+            const title = card.querySelector('h3')?.textContent || 'ไม่ระบุ';
+            const content = card.querySelector('.policy-content')?.innerHTML || 'ไม่มีรายละเอียด';
+            
+            let modal = document.getElementById('policy-detail-modal');
+            if (!modal) {
+                modal = document.createElement('div');
+                modal.id = 'policy-detail-modal';
+                modal.className = 'policy-detail-modal';
+                document.body.appendChild(modal);
+            }
+
+            modal.innerHTML = `
+                <div class="policy-detail-content">
+                    <button class="policy-detail-close" onclick="closePolicyDetail()">×</button>
+                    <h2>${title}</h2>
+                    <div class="policy-detail-body">${content}</div>
+                </div>
+            `;
+            modal.classList.add('active');
+        }
+
+        function closePolicyDetail() {
+            const modal = document.getElementById('policy-detail-modal');
+            if (modal) {
+                modal.classList.remove('active');
+            }
+        }
+
+        function openPolicyBook(event) {
+            event.preventDefault();
+            alert('คลิกหรือดาวน์โหลดเอกสารหนังสือนโยบายเล่มนี้ (อยู่ระหว่างการพัฒนา)');
+        }
+
+        document.addEventListener('click', (e) => {
+            if (e.target.id === 'policy-detail-modal') {
+                closePolicyDetail();
+            }
+        });
+    </script>
+</body>
+</html>

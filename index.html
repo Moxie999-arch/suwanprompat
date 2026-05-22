@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SUWARNPROMPAT - สภานักเรียน</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Background Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <!-- Mouse Following Effect Container -->
+    <div class="cursor-follow-container"></div>
+
+    <!-- Navigation -->
+    <nav id="navbar">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Suvarnprompat Logo"
+                    style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+                SUWARNPROMPAT
+            </a>
+            <div style="display: flex; gap: 1rem;">
+                <a href="members.html" class="btn btn-glass" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">ทีมงาน</a>
+                <a href="policies.html" class="btn btn-glass" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">นโยบาย</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero container">
+        <div class="hero-image-bg">
+            <!-- ภาพพื้นหลัง -->
+            <!-- <img src="hero-banner.jpg" alt="Students walking"> -->
+        </div>
+
+        <div class="hero-content-wrapper fade-up stagger-1">
+            <div class="hero-glass-card">
+                <img src="Logo.png" alt="Suvarnprompat Logo" class="hero-logo-large">
+                <h1 class="hero-title">SUWARNPROMPAT</h1>
+                <p class="hero-slogan">"ให้โอกาสเราได้นำความฝันไปสู่อนาคตด้วยการ <strong
+                        style="color:var(--color-orange)">ลงมือทำ</strong> เพื่อบรรลุความฝันของทุกคน"</p>
+
+                <a href="members.html" class="btn btn-primary" style="margin-top: 1rem;">
+                    ข้อมูลสมาชิก
+                    <svg style="margin-left:10px;" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+
+        <a href="#video-section" class="scroll-indicator fade-up stagger-3">
+            เลื่อนลง
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 13l5 5 5-5M7 6l5 5 5-5" />
+            </svg>
+        </a>
+    </section>
+
+    <!-- Video Section -->
+    <section id="video-section" class="video-section container fade-up">
+        <div class="section-header">
+            <h2>MUSIC VIDEO</h2>
+            <p>"Give us a chance to turn the future into reality by <span
+                    style="color:var(--color-orange);font-weight:600;">taking real action</span> toward our dreams."</p>
+        </div>
+
+        <div class="video-wrapper">
+            <!-- ผู้ใช้: กรุณาตั้งชื่อไฟล์วิดีโอว่า 'music-video.mp4' (ถ้านามสกุลอื่นให้แก้ตรง source) -->
+            <video id="music-video" width="100%" height="100%" style="object-fit:cover; display:none;" controls>
+                <source src="music-video.mp4" type="video/mp4">
+                เบราว์เซอร์ของคุณไม่รองรับการเล่นวิดีโอ
+            </video>
+
+            <div id="video-overlay" style="position:absolute;top:0;left:0;width:100%;height:100%;cursor:pointer;">
+                <!-- ผู้ใช้: เอาคอมเมนต์บรรทัดล่างออกเมื่อมีรูปปก แล้วลบ div สีฟ้าออก -->
+                <!-- <img src="video-thumbnail.jpg" alt="Video Thumbnail" style="width:100%;height:100%;object-fit:cover;"> -->
+                <div
+                    style="width:100%;height:100%;background:linear-gradient(to bottom, #a1c4fd, #c2e9fb);display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding-bottom:10%;color:#fff;">
+                    [ รูปภาพ video-thumbnail.jpg ]</div>
+
+                <div class="play-btn">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M8 5v14l11-7z" />
+                    </svg>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Policies Section -->
+    <section class="policies-section container fade-up">
+        <div class="section-header">
+            <h2 style="font-size: 3rem;">นโยบายของเรา</h2>
+            <p>เรามุ่งมั่นที่จะพัฒนาและสร้างสรรค์สิ่งใหม่ๆ เพื่อประโยชน์สูงสุดของนักเรียนทุกคน</p>
+        </div>
+
+        <div class="policies-grid">
+            <!-- Policy 1 -->
+            <div class="policy-card glass-panel">
+                <h3> ด้านวิชาการ</h3>
+                <p>3 นโยบายด้านการศึกษาและพัฒนาวิชาการ</p>
+            </div>
+
+            <!-- Policy 2 -->
+            <div class="policy-card glass-panel">
+                <h3> ด้านกิจกรรม</h3>
+                <p>4 นโยบายด้านการจัดกิจกรรมและพัฒนาบุคลิกภาพ</p>
+            </div>
+
+            <!-- Policy 3 -->
+            <div class="policy-card glass-panel">
+                <h3> ด้านสังคม</h3>
+                <p>4 นโยบายด้านสัมพันธ์และความเป็นน้ำหนึ่งใจเดียวกัน</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+            <a href="policies.html" class="btn btn-primary">
+                ดูนโยบายทั้งหมด
+                <svg style="margin-left:10px;" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7" />
+                </svg>
+            </a>
+        </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact Section -->
+    <footer class="footer container fade-up">
+        <div class="footer-content glass-panel" style="padding: 6rem 4rem; border-radius: 30px;">
+            <div class="footer-text">
+                <h2 style="font-size: 2.2rem; margin-bottom: 0.5rem; white-space: nowrap;">COME TO KNOW US MORE</h2>
+                <h3 style="color:var(--color-orange); font-size: 1.4rem; margin-bottom: 0.5rem; white-space: nowrap;">
+                    "พวกเราพร้อมรับฟังทุกเสียงและทุกปัญหาของท่าน"</h3>
+                <p style="font-size: 1.1rem; margin-bottom: 1.5rem; white-space: nowrap;">หากต้องการสอบถามหรือปรึกษาปัญหา ท่านสามารถสอบถามได้ที่ช่องทางด้านล่างนี้</p>
+
+                <a href="#" class="btn btn-primary">
+                    IG พรรค NGL
+                </a>
+            </div>
+
+            <div class="footer-qr-container">
+                <div class="qr-box">
+                    <div class="qr-image">
+                        <!-- ผู้ใช้: กรุณาตั้งชื่อไฟล์รูป QR Code IG ว่า 'qr-ig.png' -->
+                        <!-- <img src="images/qr-ig.png" alt="IG QR Code"> -->
+                        <div
+                            style="width:100%;height:100%;background:#eee;display:flex;align-items:center;justify-content:center;color:#999;font-size:0.8rem;">
+                            [ qr-ig.png ]</div>
+                    </div>
+                    <p style="font-size: 0.9rem; font-weight: 500;">QR code IG</p>
+                </div>
+
+                <div class="qr-box">
+                    <div class="qr-image">
+                        <!-- ผู้ใช้: กรุณาตั้งชื่อไฟล์รูป QR Code Tiktok ว่า 'qr-tiktok.png' -->
+                        <!-- <img src="images/qr-tiktok.png" alt="Tiktok QR Code"> -->
+                        <div
+                            style="width:100%;height:100%;background:#eee;display:flex;align-items:center;justify-content:center;color:#999;font-size:0.8rem;">
+                            [ qr-tiktok.png ]</div>
+                    </div>
+                    <p style="font-size: 0.9rem; font-weight: 500;">QR code Tiktok<br>(ถ้ามี)</p>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem; color: var(--color-text-light); font-size: 0.9rem;">
+            &copy; 2026 SUWARNPROMPAT. All rights reserved.
+        </div>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>

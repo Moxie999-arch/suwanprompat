@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>สมาชิก - SUWARNPROMPAT</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Blobs -->
+    <div class="blob-container">
+        <div class="blob blob-1" style="background:var(--color-orange);"></div>
+        <div class="blob blob-2" style="background:var(--color-yellow);"></div>
+        <div class="blob blob-3" style="background:var(--color-light-orange);"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" class="scrolled">
+        <div class="container nav-content">
+            <a href="index.html" class="logo">
+                <img src="Logo.png" alt="Suvarnprompat Logo" style="width:40px;height:40px;border-radius:50%;object-fit:cover;">
+                SUWARNPROMPAT
+            </a>
+            <a href="index.html" class="btn btn-glass" style="padding: 0.5rem 1.5rem; font-size: 0.9rem;">กลับหน้าหลัก</a>
+        </div>
+    </nav>
+
+    <!-- Members Hero / Navigation -->
+    <section class="members-hero container fade-up">
+        <h1 style="margin-bottom: 0.5rem;">ทีมงานของเรา</h1>
+        <p style="font-size: 1.2rem; max-width: 600px; margin: 0 auto;">บุคลากรที่มีความมุ่งมั่น ตั้งใจ พร้อมทำงานเพื่อพัฒนาโรงเรียน</p>
+        
+        <div class="role-filters">
+            <button class="filter-btn active" data-filter="all">ทั้งหมด</button>
+            <button class="filter-btn" data-filter="executive">บริหาร</button>
+            <button class="filter-btn" data-filter="academic">วิชาการ</button>
+            <button class="filter-btn" data-filter="budget">งบประมาณ</button>
+            <button class="filter-btn" data-filter="hr-general">บุคคลและกิจการทั่วไป</button>
+            <button class="filter-btn" data-filter="other">อื่นๆ</button>
+        </div>
+    </section>
+
+    <!-- Members List (Masonry Layout for varying sizes) -->
+    <section class="container">
+        <div class="masonry-grid">
+            
+            <!-- 1. ประธานนักเรียน -->
+            <div class="masonry-item member-card filter-item executive" onclick="openMemberDetail(event)">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#e0e0e0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-1.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role">ประธานนักเรียน</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div class="portfolio-section">
+                        <h4>ผลงานที่ผ่านมา:</h4>
+                        <div class="portfolio-preview">
+                            <ul class="portfolio-list preview-list">
+                                <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                            </ul>
+                        </div>
+                        <span class="see-more-btn">ดูรายละเอียดเพิ่มเติม</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. เลขานุการ -->
+            <div class="masonry-item member-card filter-item executive">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#d0d0d0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-2.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-yellow);">เลขานุการ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. รองประธานนักเรียนฝ่ายวิชาการ -->
+            <div class="masonry-item member-card filter-item academic">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#c0c0c0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-3.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-orange);">รองประธานฯ ฝ่ายวิชาการ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. ผู้ช่วยรองประธานนักเรียนฝ่ายวิชาการ -->
+            <div class="masonry-item member-card filter-item academic">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#d5d5d5;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-4.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role">ผู้ช่วยรองฯ ฝ่ายวิชาการ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <!-- ตัวอย่างกรณีไม่มีผลงาน -->
+                </div>
+            </div>
+
+            <!-- 5. รองประธานนักเรียนฝ่ายงบประมาณและแผนงาน -->
+            <div class="masonry-item member-card filter-item budget">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#cdcdcd;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-5.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-yellow);">รองประธานฯ งบประมาณ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. ผู้ช่วยรองประธานนักเรียนฝ่ายงบประมาณและแผนงาน -->
+            <div class="masonry-item member-card filter-item budget">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#e5e5e5;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-6.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-orange);">ผู้ช่วยรองฯ งบประมาณ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                </div>
+            </div>
+
+            <!-- 7. หัวหน้าฝ่ายบัญชีและแผนงาน -->
+            <div class="masonry-item member-card filter-item budget">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#dcdcdc;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-7.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role">หัวหน้าฝ่ายบัญชีและแผนงาน</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 8. รองประธานนักเรียนฝ่ายบุคคล -->
+            <div class="masonry-item member-card filter-item hr-general">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#e0e0e0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-8.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-yellow);">รองประธานฯ ฝ่ายบุคคล</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                </div>
+            </div>
+            
+            <!-- 9. หัวหน้าฝ่ายกิจการนักเรียน -->
+            <div class="masonry-item member-card filter-item hr-general">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#d0d0d0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-9.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-orange);">หัวหน้าฝ่ายกิจการนักเรียน</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 10. รองประธานนักเรียนฝ่ายบริหารงานกิจการทั่วไป -->
+            <div class="masonry-item member-card filter-item hr-general">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#c0c0c0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-10.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role">รองประธานฯ กิจการทั่วไป</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                </div>
+            </div>
+            
+            <!-- 11. ผู้ช่วยรองประธานนักเรียนฝ่ายบริหารกิจการทั่วไป -->
+            <div class="masonry-item member-card filter-item hr-general">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#d5d5d5;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-11.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-yellow);">ผู้ช่วยรองฯ กิจการทั่วไป</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 12. หัวหน้าฝ่ายพัฒนาสารสนเทศ -->
+            <div class="masonry-item member-card filter-item other">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#cdcdcd;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-12.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-orange);">ฝ่ายพัฒนาสารสนเทศ</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                </div>
+            </div>
+            
+            <!-- 13. หัวหน้าฝ่ายโสตทัศนูปกรณ์ -->
+            <div class="masonry-item member-card filter-item other">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#e5e5e5;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-13.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role">ฝ่ายโสตทัศนูปกรณ์</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 14. หัวหน้าฝ่ายพยาบาล -->
+            <div class="masonry-item member-card filter-item other">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#dcdcdc;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-14.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-yellow);">ฝ่ายพยาบาล</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                </div>
+            </div>
+            
+            <!-- 15. โฆษกสภานักเรียน -->
+            <div class="masonry-item member-card filter-item other">
+                <div class="member-image-container">
+                    <div style="width:100%;height:100%;background:#e0e0e0;display:flex;align-items:center;justify-content:center;color:#777;">[ รูปภาพ member-15.jpg ]</div>
+                </div>
+                <div class="member-info">
+                    <span class="member-role" style="background:var(--color-orange);">โฆษกสภานักเรียน</span>
+                    <h3 class="member-name">นาย/นางสาว (ชื่อ-สกุล)</h3>
+                    <p class="member-class">ระดับชั้น ม.X/X<br>สายการเรียน ...</p>
+                    <div style="margin-top: 1.5rem; border-top: 1px solid rgba(0,0,0,0.1); padding-top: 1.5rem;">
+                        <h4 style="margin-bottom: 0.5rem;">ผลงานที่ผ่านมา:</h4>
+                        <ul class="portfolio-list">
+                            <li>(เพิ่มผลงานที่นี่ หรือลบออกถ้าไม่มี)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="container" style="padding: 3rem 0; text-align: center; color: var(--color-text-light);">
+        &copy; 2026 SUWARNPROMPAT. All rights reserved.
+    </footer>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
